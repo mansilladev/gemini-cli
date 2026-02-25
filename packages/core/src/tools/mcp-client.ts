@@ -750,6 +750,7 @@ async function handleAutomaticOAuth(
       issuer: oauthConfig.issuer,
       tokenUrl: oauthConfig.tokenUrl,
       scopes: oauthConfig.scopes || [],
+      registrationUrl: oauthConfig.registrationUrl,
     };
 
     // Perform OAuth authentication
@@ -1782,6 +1783,7 @@ export async function connectToMcpServer(
               issuer: oauthConfig.issuer,
               tokenUrl: oauthConfig.tokenUrl,
               scopes: oauthConfig.scopes || [],
+              registrationUrl: oauthConfig.registrationUrl,
             };
 
             // Perform OAuth authentication
